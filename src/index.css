@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  @apply bg-bg-main text-text-primary;
+  color-scheme: light;
+}
+
+.dark {
+  @apply bg-[#0f1e2d] text-[#f0ece4];
+  color-scheme: dark;
+}
+
+body {
+  @apply m-0 min-h-screen bg-bg-main font-sans text-text-primary antialiased transition-colors dark:bg-[#0f1e2d] dark:text-[#f0ece4];
+}
